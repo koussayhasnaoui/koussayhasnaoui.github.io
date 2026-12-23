@@ -50,9 +50,12 @@
         <div class="ruler" aria-hidden="true"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
         <div class="layers">
           <a href="#ae-copilot" style="--s:7.5%"><i>AE Copilot</i></a>
+          <a href="#taw-yaw" style="--s:16%"><i>Taw Yaw</i></a>
           <a href="#asset-processor" style="--s:20%"><i>AI Asset Processor</i></a>
           <a href="#color-pulse" style="--s:42%"><i>Color Pulse</i></a>
           <a href="#path-reveal" class="late" style="--s:81%"><i>Path Reveal</i></a>
+          <a href="#product-pipeline" class="late" style="--s:86.5%"><i>Product Pipeline</i></a>
+          <a href="#sticker-maker" class="late" style="--s:86.5%"><i>Sticker Maker</i></a>
           <a href="#visual-lab" class="late" style="--s:88%"><i>Visual Lab</i></a>
           <span class="playhead" aria-hidden="true"></span>
         </div>
@@ -63,7 +66,7 @@
   <section class="tools wrap" id="tools">
     <div class="sec-head">
       <h2>Tools I use<br><span class="red">at work.</span></h2>
-      <p class="sub">Each one started as something slow in my own day. Try them below: the Path Reveal clip is real output, the other demos are small simulations of what each tool does.</p>
+      <p class="sub">Each one started as something slow in my own day. The first five demos show real output or real screens, using a made-up flower shop and work session. The last three are small simulations you can play with.</p>
     </div>
 
     <article class="tool" id="path-reveal">
@@ -79,10 +82,12 @@
     <article class="tool flip" id="visual-lab">
       <div class="stage lab" id="lab">
         <div class="scene" aria-hidden="true">
-          <div class="ply p0"><em>Background</em></div>
-          <div class="ply p1"><svg viewBox="0 0 300 400"><circle cx="150" cy="215" r="112" fill="#e0182f"/><rect x="0" y="345" width="300" height="55" fill="#14080a"/></svg><em>Shapes</em></div>
-          <div class="ply p2"><svg viewBox="0 0 300 400"><defs><linearGradient id="bt" x1="0" x2="1"><stop offset="0" stop-color="#b9b3a8"/><stop offset=".35" stop-color="#fffdf8"/><stop offset="1" stop-color="#9d968a"/></linearGradient></defs><rect x="128" y="112" width="44" height="40" rx="7" fill="#17171b"/><rect x="104" y="146" width="92" height="196" rx="20" fill="url(#bt)"/><rect x="104" y="206" width="92" height="74" fill="#5c0b14"/><path d="M150 222v42M129 243h42" stroke="#ebe7df" stroke-width="9"/></svg><em>Photo</em></div>
-          <div class="ply p3"><svg viewBox="0 0 300 400"><g fill="#ebe7df" font-family="Outfit,sans-serif" font-weight="900" text-anchor="middle"><text x="150" y="64" font-size="50" letter-spacing="-1">AFTER</text><text x="150" y="102" font-size="38">THE RAIN</text><text x="150" y="380" font-size="17" font-weight="600">New night serum</text></g></svg><em>Text</em></div>
+          <div class="ply" style="--z:0"><img src="media/lab-bg.webp" width="720" height="900" alt=""><em>Background</em></div>
+          <div class="ply" style="--z:1"><img src="media/lab-bar.webp" width="720" height="900" alt=""><em>Bar</em></div>
+          <div class="ply" style="--z:2"><img src="media/lab-photo.webp" width="720" height="900" alt=""><em>Photo</em></div>
+          <div class="ply" style="--z:3"><img src="media/lab-badge.webp" width="720" height="900" alt=""><em>Badge</em></div>
+          <div class="ply" style="--z:4"><img src="media/lab-headline.webp" width="720" height="900" alt=""><em>Headline</em></div>
+          <div class="ply" style="--z:5"><img src="media/lab-tagline.webp" width="720" height="900" alt=""><em>Tagline</em></div>
         </div>
         <label class="control"><span>Split layers</span><input type="range" id="split" min="0" max="100" value="0"></label>
       </div>
@@ -94,7 +99,37 @@
       </div>
     </article>
 
-    <article class="tool" id="asset-processor">
+    <article class="tool" id="product-pipeline">
+      <div class="stage clip"><img src="media/product-pipeline.gif" width="1000" height="560" alt="A 394 pixel photo of flowers, the 2884 pixel transparent cutout made from it, and the cutout placed in a new scene" loading="lazy"></div>
+      <div class="copy">
+        <h3>Product Pipeline</h3>
+        <p class="big">Small, messy photo in. Big, clean cutout out.</p>
+        <p>Drop in a folder of images and it upscales each one, removes the background, crops to the subject and saves a transparent PNG. A before and after slider makes checking quick.</p>
+        <p class="meta"><b>Working, personal use</b> Python · Real-ESRGAN · BiRefNet · ONNX</p>
+      </div>
+    </article>
+
+    <article class="tool flip" id="sticker-maker">
+      <div class="stage clip"><img src="media/sticker-maker.gif" width="1000" height="400" alt="A brief with three sizes, the sticker laid out for each size, and the white ink mask for each one" loading="lazy"></div>
+      <div class="copy">
+        <h3>Sticker Maker</h3>
+        <p class="big">One Excel brief becomes a set of print files.</p>
+        <p>It reads the sizes and languages from the brief, lays the design out again for each shape, draws the white ink mask and builds the InDesign file and print PDF. Then it checks that the mask matches the artwork.</p>
+        <p class="meta"><b>Working, personal use</b> Python · InDesign · ExtendScript · Excel</p>
+      </div>
+    </article>
+
+    <article class="tool" id="taw-yaw">
+      <div class="stage clip"><img src="media/taw-yaw.gif" width="1000" height="560" alt="The Taw Yaw stopwatch running, a paused session with notes, and the finished session record" loading="lazy"></div>
+      <div class="copy">
+        <h3>Taw Yaw</h3>
+        <p class="big">A stopwatch that writes the work report for you.</p>
+        <p>Each pause closes a segment and asks what you just did. At the end, one click turns the session into a clean image you can send. The data stays on the device.</p>
+        <p class="meta"><b>Working, v1.6</b> Electron · React · TypeScript</p>
+      </div>
+    </article>
+
+    <article class="tool flip" id="asset-processor">
       <div class="stage compare" id="compare">
         <canvas id="cAfter" width="960" height="720" role="img" aria-label="After: a sharp bottle on a transparent background"></canvas>
         <canvas id="cBefore" width="960" height="720" role="img" aria-label="Before: a small, blurry bottle photo with its background"></canvas>
@@ -110,7 +145,7 @@
       </div>
     </article>
 
-    <article class="tool flip" id="color-pulse">
+    <article class="tool" id="color-pulse">
       <div class="stage pulse">
         <div class="cells" id="cells" aria-hidden="true"></div>
         <div class="seg glass" id="modes" role="group" aria-label="Colour mode">
@@ -125,7 +160,7 @@
       </div>
     </article>
 
-    <article class="tool" id="ae-copilot">
+    <article class="tool flip" id="ae-copilot">
       <div class="stage copilot" id="copilot">
         <div class="comp" aria-hidden="true"><b id="title">TITLE</b></div>
         <div class="chat">
@@ -150,13 +185,10 @@
       <div>
         <h2 class="small">Also built</h2>
         <dl>
-          <div><dt>Product Pipeline</dt><dd>Drop in product photos, get them upscaled and cut out in batches.</dd></div>
-          <div><dt>Sticker Maker</dt><dd>Turns a spreadsheet brief and reference layouts into print-ready InDesign files.</dd></div>
           <div><dt>Promo Generator</dt><dd>One brief sheet builds a month of After Effects projects and queues the renders.</dd></div>
           <div><dt>Glass Studio</dt><dd>Editable liquid-glass panels inside After Effects.</dd></div>
           <div><dt>Clipboard OCR</dt><dd>Reads the text in a screenshot, offline, from an After Effects panel.</dd></div>
           <div><dt>Resize & Fit</dt><dd>Adapts an InDesign page to a new size.</dd></div>
-          <div><dt>Taw Yaw</dt><dd>A desktop stopwatch that logs work in segments and exports a session record.</dd></div>
           <div><dt><a href="https://koussay-motion-portfolio.vercel.app/" target="_blank" rel="noopener">Motion portfolio ↗</a></dt><dd>My film site, with the rain and glass effects written for it.</dd></div>
         </dl>
       </div>
