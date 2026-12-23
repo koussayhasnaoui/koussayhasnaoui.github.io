@@ -182,7 +182,7 @@ dd{color:var(--muted)}
 
 @media (max-width:940px){
   .tool,.tool.flip,.two{grid-template-columns:minmax(0,1fr)}
-  .tool.flip .stage{order:0}
+  .tool .stage,.tool.flip .stage{order:2}  /* title first, then its demo */
   .hero-photo{width:100%;opacity:.5}
   .lab{--gap:10.5vw}
 }
