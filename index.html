@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Koussay Hasnaoui — Tools & Automation</title>
+<meta name="description" content="Motion designer building After Effects panels and local AI apps that take the repetitive work out of production.">
+<meta property="og:title" content="Koussay Hasnaoui — Tools & Automation">
+<meta property="og:description" content="After Effects panels and local AI apps, built by a motion designer for real production work.">
+<meta name="theme-color" content="#050505">
+<link rel="icon" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#tools">Skip to the tools</a>
+<canvas id="rainBg" class="rain-bg" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav glass" data-liquid data-refract="38">
+  <a class="brand" href="#top" aria-label="Koussay Hasnaoui, back to top">K<span>/</span>H</a>
+  <nav aria-label="Main">
+    <a href="#tools">Tools</a>
+    <a href="#more">More builds</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-photo" aria-hidden="true"><img src="media/koussay-hero.webp" alt="" width="853" height="1272" fetchpriority="high"></div>
+    <canvas id="heroGL" class="hero-gl" data-photo="media/koussay-hero.webp" aria-hidden="true"></canvas>
+    <div class="hero-inner wrap">
+      <p class="eyebrow glass chip"><span class="live"></span>Motion designer · Tool builder</p>
+      <h1 class="name" aria-label="Koussay Hasnaoui">
+        <svg viewBox="4 -73 502 76" aria-hidden="true"><path class="solid" fill-rule="evenodd" d="M6.2,-70L30.5,-70 30.5,-46.5 32.6,-46.5C38.5,-46.5,40.4,-47.7,42.1,-53L47.7,-70 73.8,-70 63.7,-43C62.2,-39.4,60.7,-36.4,59,-33.9L76.2,5.5E-07 48.6,5.5E-07 37,-24.8 30.5,-24.8 30.5,5.5E-07 6.2,5.5E-07 6.2,-70zM117,-49.5C108.5,-49.5 102.6,-43.6 102.6,-35 102.6,-26.3 108.5,-20.5 117,-20.5 125.3,-20.5 131.3,-26.3 131.3,-35 131.3,-43.6 125.3,-49.5 117,-49.5z M117,-71.5C140,-71.5 155.8,-56.4 155.8,-35 155.8,-13.6 140,1.5 117,1.4 94.0,1.5 78.2,-13.6 78.2,-35 78.2,-56.4 94.0,-71.5 117,-71.5zM161.6,-70L185.7,-70 185.7,-30.4C185.7,-24 188.5,-20.7 193.7,-20.7 199.1,-20.7 201.7,-24 201.7,-30.4L201.7,-70 226,-70 226,-29.0C226,-9.9 213.7,1.5 193.7,1.4 173.8,1.5 161.6,-9.9 161.6,-29.0L161.6,-70zM260.7,-71.5C278.8,-71.5,290.2,-62.2,290.5,-47.5L267.8,-47.5C267.8,-51.9 265.5,-54.2 261.2,-54.2 257.5,-54.2 255.1,-52.6 255.1,-49.9 255.1,-46.7 258.1,-44.9 266.6,-43.2 284.1,-40 291.7,-33.2 291.7,-21.2 291.7,-6.9 280.8,1.5 262.2,1.5 243.1,1.5 232,-7.5 232,-23L255.1,-23C255.1,-18.5 257.6,-16 262.1,-15.9 265.8,-16 268.2,-17.6 268.2,-20.4 268.2,-23.8 264.7,-26 256.7,-27.3 240.1,-30.1 232.5,-37.2 232.5,-49.4 232.5,-63.1 243.1,-71.5 260.7,-71.5zM323.7,-71.5C341.8,-71.5,353.1,-62.2,353.4,-47.5L330.8,-47.5C330.8,-51.9 328.4,-54.2 324.1,-54.2 320.4,-54.2 318.1,-52.6 318.1,-49.8 318.1,-46.7 321,-44.9 329.5,-43.2 347,-40 354.7,-33.2 354.7,-21.2 354.7,-6.9 343.8,1.5 325.1,1.4 306,1.5 294.9,-7.5 294.9,-23.0L318,-23.0C318,-18.5 320.5,-16 325,-15.9 328.8,-16 331.1,-17.6 331.1,-20.3 331.1,-23.8 327.6,-26 319.6,-27.2 303.1,-30.1 295.4,-37.2 295.4,-49.4 295.4,-63.1 306.1,-71.5 323.7,-71.5zM393.8,-43.8L387.7,-24.6 400.3,-24.6 394.2,-43.8 393.8,-43.8z M381.3,-70L406.6,-70 432.7,1.3E-06 407.3,1.3E-06 404.2,-8.7 383.7,-8.7 380.6,1.3E-06 355.3,1.3E-06 381.3,-70zM430.7,-70L457.6,-70 463.2,-57 467.6,-46.3 467.8,-46.3 472.1,-57 477.7,-70 504.7,-70 479.8,-23.7 479.8,3.6E-07 455.7,3.6E-07 455.7,-23.3 430.7,-70z"/></svg>
+        <svg viewBox="4 -73 552 76" aria-hidden="true"><path class="ghost" d="M6.2,-70L30.5,-70 30.5,-46.6 46.9,-46.6 46.9,-70 71.0,-70 71.0,-5.0E-07 46.9,-5.0E-07 46.9,-24.6 30.5,-24.6 30.5,-5.0E-07 6.2,-5.0E-07 6.2,-70zM113.6,-43.9L107.5,-24.7 120.1,-24.7 114,-43.9 113.6,-43.9z M101.2,-70L126.4,-70 152.5,-8.1E-07 127.1,-8.1E-07 124,-8.6 103.5,-8.6 100.4,-8.1E-07 75.2,-8.1E-07 101.2,-70zM181.8,-71.5C199.9,-71.5,211.2,-62.2,211.5,-47.5L188.9,-47.5C188.9,-51.9 186.5,-54.2 182.1,-54.2 178.5,-54.2 176.1,-52.6 176.1,-49.9 176.1,-46.7 179.1,-44.9 187.6,-43.2 205.1,-40 212.8,-33.2 212.8,-21.2 212.8,-6.9 201.9,1.5 183.2,1.5 164.1,1.5 153,-7.5 153,-23.0L176.1,-23.0C176.1,-18.5 178.6,-16 183.1,-15.9 186.9,-16 189.2,-17.6 189.2,-20.3 189.2,-23.8 185.7,-26 177.6,-27.3 161.1,-30.1 153.5,-37.2 153.5,-49.4 153.5,-63.1 164.1,-71.5 181.8,-71.5zM219.5,-70L239.0,-70 261.5,-39.7 261.8,-39.7 261.7,-48.7 261.7,-70 285.3,-70 285.3,4.5E-07 265.7,4.5E-07 243.3,-30.4 243,-30.4 243.1,-21.3 243.1,4.5E-07 219.5,4.5E-07 219.5,-70zM327.8,-43.9L321.7,-24.7 334.3,-24.7 328.2,-43.9 327.8,-43.9z M315.3,-70L340.6,-70 366.7,2.1E-06 341.3,2.1E-06 338.2,-8.7 317.7,-8.7 314.6,2.1E-06 289.3,2.1E-06 315.3,-70zM405.8,-49.4C397.5,-49.5 391.6,-43.6 391.6,-35 391.6,-26.3 397.5,-20.5 405.8,-20.5 414.2,-20.5 420.2,-26.3 420.2,-35 420.2,-43.6 414.2,-49.5 405.8,-49.4z M405.8,-71.5C428.8,-71.5 444.7,-56.4 444.7,-35 444.7,-13.6 428.8,1.5 405.8,1.4 383,1.5 367.2,-13.6 367.2,-35 367.2,-56.4 383,-71.5 405.8,-71.5zM450.5,-70L474.6,-70 474.6,-30.4C474.6,-24 477.3,-20.7 482.6,-20.6 488.0,-20.7 490.6,-24 490.6,-30.4L490.6,-70 514.8,-70 514.8,-29.1C514.8,-9.9 502.6,1.5 482.6,1.4 462.7,1.5 450.5,-9.9 450.5,-29.1L450.5,-70zM524.5,-70L548.7,-70 548.7,3.8E-07 524.5,3.8E-07 524.5,-70z"/><path class="line" d="M6.2,-70L30.5,-70 30.5,-46.6 46.9,-46.6 46.9,-70 71.0,-70 71.0,-5.0E-07 46.9,-5.0E-07 46.9,-24.6 30.5,-24.6 30.5,-5.0E-07 6.2,-5.0E-07 6.2,-70zM113.6,-43.9L107.5,-24.7 120.1,-24.7 114,-43.9 113.6,-43.9z M101.2,-70L126.4,-70 152.5,-8.1E-07 127.1,-8.1E-07 124,-8.6 103.5,-8.6 100.4,-8.1E-07 75.2,-8.1E-07 101.2,-70zM181.8,-71.5C199.9,-71.5,211.2,-62.2,211.5,-47.5L188.9,-47.5C188.9,-51.9 186.5,-54.2 182.1,-54.2 178.5,-54.2 176.1,-52.6 176.1,-49.9 176.1,-46.7 179.1,-44.9 187.6,-43.2 205.1,-40 212.8,-33.2 212.8,-21.2 212.8,-6.9 201.9,1.5 183.2,1.5 164.1,1.5 153,-7.5 153,-23.0L176.1,-23.0C176.1,-18.5 178.6,-16 183.1,-15.9 186.9,-16 189.2,-17.6 189.2,-20.3 189.2,-23.8 185.7,-26 177.6,-27.3 161.1,-30.1 153.5,-37.2 153.5,-49.4 153.5,-63.1 164.1,-71.5 181.8,-71.5zM219.5,-70L239.0,-70 261.5,-39.7 261.8,-39.7 261.7,-48.7 261.7,-70 285.3,-70 285.3,4.5E-07 265.7,4.5E-07 243.3,-30.4 243,-30.4 243.1,-21.3 243.1,4.5E-07 219.5,4.5E-07 219.5,-70zM327.8,-43.9L321.7,-24.7 334.3,-24.7 328.2,-43.9 327.8,-43.9z M315.3,-70L340.6,-70 366.7,2.1E-06 341.3,2.1E-06 338.2,-8.7 317.7,-8.7 314.6,2.1E-06 289.3,2.1E-06 315.3,-70zM405.8,-49.4C397.5,-49.5 391.6,-43.6 391.6,-35 391.6,-26.3 397.5,-20.5 405.8,-20.5 414.2,-20.5 420.2,-26.3 420.2,-35 420.2,-43.6 414.2,-49.5 405.8,-49.4z M405.8,-71.5C428.8,-71.5 444.7,-56.4 444.7,-35 444.7,-13.6 428.8,1.5 405.8,1.4 383,1.5 367.2,-13.6 367.2,-35 367.2,-56.4 383,-71.5 405.8,-71.5zM450.5,-70L474.6,-70 474.6,-30.4C474.6,-24 477.3,-20.7 482.6,-20.6 488.0,-20.7 490.6,-24 490.6,-30.4L490.6,-70 514.8,-70 514.8,-29.1C514.8,-9.9 502.6,1.5 482.6,1.4 462.7,1.5 450.5,-9.9 450.5,-29.1L450.5,-70zM524.5,-70L548.7,-70 548.7,3.8E-07 524.5,3.8E-07 524.5,-70z"/></svg>
+      </h1>
+      <p class="lead">I make motion for a living, and I build <b>After Effects panels</b> and <b>local AI apps</b> that take the repetitive work out of it.</p>
+      <div class="cta">
+        <a class="btn glass primary" data-liquid data-refract="30" href="#tools">See the tools</a>
+        <a class="btn glass" data-liquid data-refract="30" href="https://koussay-motion-portfolio.vercel.app/" target="_blank" rel="noopener">Watch my motion work ↗</a>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="timeline glass" aria-label="Main tools, by when I started them in 2026">
+        <div class="ruler" aria-hidden="true"><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></div>
+        <div class="layers">
+          <a href="#ae-copilot" style="--s:7.5%"><i>AE Copilot</i></a>
+          <a href="#asset-processor" style="--s:20%"><i>AI Asset Processor</i></a>
+          <a href="#color-pulse" style="--s:42%"><i>Color Pulse</i></a>
+          <a href="#path-reveal" class="late" style="--s:81%"><i>Path Reveal</i></a>
+          <a href="#visual-lab" class="late" style="--s:88%"><i>Visual Lab</i></a>
+          <span class="playhead" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tools wrap" id="tools">
+    <div class="sec-head">
+      <h2>Tools I use<br><span class="red">at work.</span></h2>
+      <p class="sub">Each one started as something slow in my own day. Try them below: the Path Reveal clip is real output, the other demos are small simulations of what each tool does.</p>
+    </div>
+
+    <article class="tool" id="path-reveal">
+      <div class="stage paper"><img src="media/path-reveal.gif" width="504" height="384" alt="The words Joyeux Noël drawing themselves on, stroke by stroke" loading="lazy"></div>
+      <div class="copy">
+        <h3>Path Reveal</h3>
+        <p class="big">Turns flat lettering into a handwriting animation.</p>
+        <p>It reads a transparent PNG or a shape layer, finds the pen strokes, matches the brush to the thickness of the ink and builds the reveal in After Effects. You can reorder, reverse and retime every stroke first.</p>
+        <p class="meta"><b>Working, v0.6</b> After Effects · JavaScript · ExtendScript</p>
+      </div>
+    </article>
+
+    <article class="tool flip" id="visual-lab">
+      <div class="stage lab" id="lab">
+        <div class="scene" aria-hidden="true">
+          <div class="ply p0"><em>Background</em></div>
+          <div class="ply p1"><svg viewBox="0 0 300 400"><circle cx="150" cy="215" r="112" fill="#e0182f"/><rect x="0" y="345" width="300" height="55" fill="#14080a"/></svg><em>Shapes</em></div>
+          <div class="ply p2"><svg viewBox="0 0 300 400"><defs><linearGradient id="bt" x1="0" x2="1"><stop offset="0" stop-color="#b9b3a8"/><stop offset=".35" stop-color="#fffdf8"/><stop offset="1" stop-color="#9d968a"/></linearGradient></defs><rect x="128" y="112" width="44" height="40" rx="7" fill="#17171b"/><rect x="104" y="146" width="92" height="196" rx="20" fill="url(#bt)"/><rect x="104" y="206" width="92" height="74" fill="#5c0b14"/><path d="M150 222v42M129 243h42" stroke="#ebe7df" stroke-width="9"/></svg><em>Photo</em></div>
+          <div class="ply p3"><svg viewBox="0 0 300 400"><g fill="#ebe7df" font-family="Outfit,sans-serif" font-weight="900" text-anchor="middle"><text x="150" y="64" font-size="50" letter-spacing="-1">AFTER</text><text x="150" y="102" font-size="38">THE RAIN</text><text x="150" y="380" font-size="17" font-weight="600">New night serum</text></g></svg><em>Text</em></div>
+        </div>
+        <label class="control"><span>Split layers</span><input type="range" id="split" min="0" max="100" value="0"></label>
+      </div>
+      <div class="copy">
+        <h3>Visual Lab</h3>
+        <p class="big">Pulls a finished poster apart so it can move.</p>
+        <p>A Windows app that separates text, shapes, photos and background, then rebuilds what was hidden behind each one and saves a layered PSD. It also generates images on my own graphics card, with no cloud service.</p>
+        <p class="meta"><b>Working, personal use</b> Python · ComfyUI · SDXL · BiRefNet · SAM · LaMa</p>
+      </div>
+    </article>
+
+    <article class="tool" id="asset-processor">
+      <div class="stage compare" id="compare">
+        <canvas id="cAfter" width="960" height="720" role="img" aria-label="After: a sharp bottle on a transparent background"></canvas>
+        <canvas id="cBefore" width="960" height="720" role="img" aria-label="Before: a small, blurry bottle photo with its background"></canvas>
+        <span class="tag l">Before</span><span class="tag r">After</span>
+        <span class="bar" aria-hidden="true"></span>
+        <input type="range" id="wipe" min="0" max="100" value="50" aria-label="Compare before and after">
+      </div>
+      <div class="copy">
+        <h3>AI Asset Processor</h3>
+        <p class="big">Clean, sharp cutouts without leaving After Effects.</p>
+        <p>Select an image layer and click Process. It removes the background, upscales only when the image is too small, then swaps the result into the same layer. Timing, name and opacity stay put, and everything runs locally.</p>
+        <p class="meta"><b>Working, v1.0</b> After Effects · Python · ONNX · BiRefNet · Real-ESRGAN</p>
+      </div>
+    </article>
+
+    <article class="tool flip" id="color-pulse">
+      <div class="stage pulse">
+        <div class="cells" id="cells" aria-hidden="true"></div>
+        <div class="seg glass" id="modes" role="group" aria-label="Colour mode">
+          <button type="button" aria-pressed="true" data-mode="cycle">Palette</button><button type="button" aria-pressed="false" data-mode="alternate">Alternate</button><button type="button" aria-pressed="false" data-mode="breathe">Breathe</button><button type="button" aria-pressed="false" data-mode="flicker">Flicker</button>
+        </div>
+      </div>
+      <div class="copy">
+        <h3>Color Pulse</h3>
+        <p class="big">Colour that moves across a whole stack of layers.</p>
+        <p>Select the layers, pick a mode and a palette, click Apply. It uses After Effects' own colour properties, so nothing extra runs while rendering, and removing it brings your original expressions back.</p>
+        <p class="meta"><b>Early version, v0.1</b> After Effects · JavaScript · Expressions</p>
+      </div>
+    </article>
+
+    <article class="tool" id="ae-copilot">
+      <div class="stage copilot" id="copilot">
+        <div class="comp" aria-hidden="true"><b id="title">TITLE</b></div>
+        <div class="chat">
+          <div class="asks" role="group" aria-label="Example requests">
+            <button type="button" data-ask="fade">Fade the title in</button><button type="button" data-ask="scale">Make it bigger</button><button type="button" data-ask="spin">Add a slow tilt</button>
+          </div>
+          <div class="plan" id="plan" aria-live="polite">Pick a request to see what it would change.</div>
+          <div class="acts"><button type="button" class="ok" id="approve" disabled>Approve</button><button type="button" id="undo" disabled>Undo</button></div>
+        </div>
+      </div>
+      <div class="copy">
+        <h3>AE Copilot</h3>
+        <p class="big">Ask for a change. Approve it. Done.</p>
+        <p>An assistant panel that reads the open composition and proposes edits from a written request. By default nothing changes until you approve, and each batch is a single undo.</p>
+        <p class="meta"><b>Prototype</b> After Effects · C# · OpenAI API</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="more wrap" id="more">
+    <div class="two">
+      <div>
+        <h2 class="small">Also built</h2>
+        <dl>
+          <div><dt>Product Pipeline</dt><dd>Drop in product photos, get them upscaled and cut out in batches.</dd></div>
+          <div><dt>Sticker Maker</dt><dd>Turns a spreadsheet brief and reference layouts into print-ready InDesign files.</dd></div>
+          <div><dt>Promo Generator</dt><dd>One brief sheet builds a month of After Effects projects and queues the renders.</dd></div>
+          <div><dt>Glass Studio</dt><dd>Editable liquid-glass panels inside After Effects.</dd></div>
+          <div><dt>Clipboard OCR</dt><dd>Reads the text in a screenshot, offline, from an After Effects panel.</dd></div>
+          <div><dt>Resize & Fit</dt><dd>Adapts an InDesign page to a new size.</dd></div>
+          <div><dt>Taw Yaw</dt><dd>A desktop stopwatch that logs work in segments and exports a session record.</dd></div>
+          <div><dt><a href="https://koussay-motion-portfolio.vercel.app/" target="_blank" rel="noopener">Motion portfolio ↗</a></dt><dd>My film site, with the rain and glass effects written for it.</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2 class="small red">In progress</h2>
+        <dl>
+          <div><dt>LocalVideoStudio</dt><dd>A private text-to-video app. Interface and backend are drafted, the video model comes next.</dd></div>
+          <div><dt>Catchup</dt><dd>Helps students see what they missed in class. Clickable prototype with sample data.</dd></div>
+          <div><dt>Tikra</dt><dd>An online store for digital goods, with checkout and an admin area.</dd></div>
+          <div><dt>Skon</dt><dd>A private companion app for goals, notes and budgeting.</dd></div>
+          <div><dt>Gym website</dt><dd>A landing page concept with a video hero.</dd></div>
+        </dl>
+        <div class="how glass">
+          <h3>How I build</h3>
+          <p>I find the problem, design the tool and direct AI coding assistants (Codex and Claude) to write it. Then I use it on my own work and fix what gets in the way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact wrap" id="contact">
+    <div class="contact-card glass" data-liquid data-refract="60">
+      <h2 class="huge">Let's make<br><span class="red">it faster.</span></h2>
+      <p class="sub">I'm open to remote roles in motion design and creative automation.</p>
+      <div class="cta center">
+        <a class="btn glass primary" data-liquid data-refract="30" href="mailto:koussayhg@gmail.com">Email me</a>
+        <a class="btn glass" data-liquid data-refract="30" href="https://www.linkedin.com/in/hasnaoui-koussay-894805355/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn glass" data-liquid data-refract="30" href="https://github.com/koussayhasnaoui" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap"><span>K<b>/</b>H</span><span>© 2026 Koussay Hasnaoui</span></footer>
+
+<script src="rain.js"></script>
+<script src="glass.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
